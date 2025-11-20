@@ -1,0 +1,32 @@
+# Core
+numpy>=1.24
+scipy>=1.10
+opencv-python>=4.7
+mediapipe>=0.10.0
+
+# ML
+torch>=2.0               # or tensorflow (pick one); tested with PyTorch
+torchvision>=0.15
+torchaudio>=2.0          # optional
+
+# Training & utils
+pyyaml>=6.0
+tqdm>=4.65
+scikit-learn>=1.2
+torchmetrics>=0.11
+pandas>=2.0
+
+# TTS
+pyttsx3>=2.90
+
+# Optional / UX
+pysimplegui>=4.60       # or PyQt6 if preferred
+matplotlib>=3.7
+
+# Logging
+tensorboard>=2.14
+wandb>=0.15.0           # optional
+
+# Export/optimizations
+onnx>=1.15.0
+onnxruntime>=1.16.0
